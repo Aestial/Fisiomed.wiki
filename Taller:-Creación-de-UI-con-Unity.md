@@ -1,3 +1,7 @@
+## Información
+* <b>Fisiomed</b>
+* Fecha: 05/05 2018
+
 ## Instrucciones
 #### 1.Descargar e instalar Unity: https://store.unity.com/download?ref=personal 
 ##### 1.1.  Elegir los siguientes componentes en el instalador:
