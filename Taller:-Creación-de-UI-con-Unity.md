@@ -27,16 +27,27 @@ _En la imagen se muestran seleccionados los componentes mínimos deseables._
 #### 2.1. Descargar de la página: https://desktop.github.com/
 #### 2.2. La aplicación es una ventana como la siguiente:
 
-<img src="https://github.com/Aestial/Fisiomed/blob/master/docs/images/inst01_github.png" width="810">
+<img src="https://github.com/Aestial/Fisiomed/blob/master/docs/images/inst01_githubdesktop.png" width="810">
+
 
 ### 3. Clonar proyecto de Github: https://github.com/Aestial/Fisiomed, 
-#### 3.1. Para ello seleccionar la opción _Clone or download_ (botón verde) y posteriormente _Open in Desktop_.
-#### 3.2.  El navegador debe lanzar el programa de Github Desktop que tenemos instalado
-#### 3.3. El repositorio debe verse como la imagen anterior en la sección de _Changes_ en caso de que no haya sido modificado ningún archivo.
+#### 3.1. Para ello seleccionar la _File_ -> _Clone Repository_.
+#### 3.2.  Copiar la siguiente URL: https://github.com/Aestial/Fisiomed.git
+
+<img src="https://github.com/Aestial/Fisiomed/blob/master/docs/images/inst02_githubclone.png" width="500">
+
+#### 3.3. El repositorio debe verse como la imagen 2.2 en la sección de _Changes_ en caso de que no haya sido modificado ningún archivo.
 #### 3.4. El en la sección de _History_ deben observarse diferentes títulos de cambios en el repositorio, así como su autor.
 ### 4.	Descargar Assets (videos): Google Drive de cuenta especial. Faltan en repositorio
 ### 5.	Reconocimiento rápido de la interfaz o Editor de Unity, relacionarla con algunos programas de creación de contenido como Photoshop, Blender, Maya, etc.
 #### 5.1. Abrir el editor de Unity.
+#### 5.2. Presionar el botón _Open_ y abrir la carpeta Fisiomed que Github clonó en nuestro disco duro.
+<img src="https://github.com/Aestial/Fisiomed/blob/master/docs/images/inst03_unityopen.png" width="810">
+
+#### 5.3. Cuando los archivos del proyecto terminen de cargar, podremos observar el Editor de Unity.
+#### 5.4. Buscar la ventana _Project_, en la que podemos encontrar los archivos o Assets de nuestro proyecto.
+#### 5.5. Darle doble click a la escena llamada 'Interfaz' que se encuentra dentro de la carpeta Escenas.
+
 ### 6.	Agregar assets en proyecto (siguiendo una buena estructura, jerarquía y nomenclatura)
 ### 7.	Checar opciones de importación de assets, crear sprites/UI a partir de imágenes PNG, crear sprites a partir del multi sprite editor (textura con tilling, atlas).
 ### 8.	Creación de escena, comprensión de los elementos de la escena, creación de objetos.
