@@ -2,7 +2,7 @@
 * <b>Fisiomed</b>
 * Lugar: Biblioteca Vasconcelos.
 * Fecha: 05/05/2018
-* Hora: 14 hrs.
+* Hora: 15 hrs.
 
 ## Instrucciones
 ### 1. Instalar Unity.
