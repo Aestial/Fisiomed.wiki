@@ -7,7 +7,7 @@
 #### 1.1. Descargar Unity Personal (gratuito) de la siguiente página: https://store.unity.com/download?ref=personal
 #### 1.2. Tal vez sea necesario obtener una cuenta de Unity (recomendable).
 #### 1.3. Elegir los siguientes componentes en el instalador:
-- Unity 2017.4.2
+- Unity 2018.1.0
 - MonoDevelop / Unity Debugger
 - Standard Assets
 - Example Project (Omitir en caso de poca memoria en HDD).
