@@ -8,7 +8,7 @@
 #### 1.2. Tal vez sea necesario obtener una cuenta de Unity (recomendable).
 #### 1.3. Elegir los siguientes componentes en el instalador:
 - Unity 2018.1.0
-- MonoDevelop / Unity Debugger
+- Visual Studio [for Mac] dado el caso, (antes MonoDevelop / Unity Debugger)
 - Standard Assets
 - Example Project (Omitir en caso de poca memoria en HDD).
 - Android Build Support
