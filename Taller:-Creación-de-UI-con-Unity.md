@@ -59,6 +59,6 @@ _En la imagen se muestran seleccionados los componentes mínimos deseables._
 ### 9.	Creación de Canvas, para interfaz 2D (UI). Configuración del canvas, conocimiento de los diferentes componentes y comportamiento. Descripción de eventos de entrada de usuario, input.
 ### 10. 	Creación de Video Player, Render Texture y un Raw Image para asignar el video en Canvas.
 ### 11.	Creación de elementos reconocidos en algunas de las pantallas (de las más sencillas), personalizar el fondo, la fuente, colores, etc.
-### 12.	Terminar la pantalla seleccionada (layout estático) desplegando algún tipo de mensaje para cada evento aunque no se tenga la lógica programada.
+### 12.	Terminar la pantalla seleccionada (layout estático, aunque no se tenga la lógica programada).
 ### 13. Animaciones de propiedades de elementos de UI (botones, imágenes, etc.)
 ### 14.	Programación básica de lógica de los eventos. Disparar un evento (reproducir sonido, cambiar texto, etc.) Introducción a la programación.
